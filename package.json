@@ -1,0 +1,17 @@
+{
+  "name": "mongodb-practical",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "This guide provides a step-by-step walkthrough of setting up a local MongoDB database, connecting it to a Node.js application, designing a schema, and performing basic data operations.",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0"
+  }
+}
